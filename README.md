@@ -88,7 +88,7 @@ A free, unofficial app for wards and branches of The Church of Jesus Christ of L
 
 ## 🌍 Beyond code
 
-I'm a **Senior Learning & Development Coordinator** for global teams, and I come from years of **translation and localization (EN · IT · FR)**. It shows in what I build: apps that teach, and that ship in more than one language from day one.
+I'm a **Senior Learning & Development Coordinator** for global teams and a **translator from English and French into Italian**: with [FF Horizon Studio](https://ffhorizon.studio) I offer translation and localization alongside app development. It shows in what I build: apps that teach, and that ship in more than one language from day one.
 
 **Graduated**
 - 🎓 **Bachelor's in Software Development** · Brigham Young University–Idaho
@@ -97,7 +97,7 @@ I'm a **Senior Learning & Development Coordinator** for global teams, and I come
 
 **Studying now**
 - 📚 **Bachelor's in Information Technology – System Administration** · BYU-Pathway Worldwide (BYU–Idaho · Ensign College)
-- 🔐 **MSc Cyber Security** · University of Liverpool (from November 2026)
+- 🔐 **MSc Cyber Security** · University of Liverpool
 - 💻 **Full-Stack AI Developer** · Epicode
 
 ---
